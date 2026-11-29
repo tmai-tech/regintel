@@ -1,5 +1,20 @@
 [
   {
+    "id": "21f0d06878b997dc",
+    "discovered_at": "2026-11-29T14:41:42.693358+00:00",
+    "country": "Canada - Federal",
+    "region": "North America",
+    "authority": "Office of the Superintendent of Financial Institutions (OSFI)",
+    "law_area": "Private; Capital",
+    "topical_relevance": "Crypto/ Digital Assets, ESG, Derivatives, Public & OTC Market",
+    "title": "OSFI launches its Competitive Prudential Initiative, putting resilience to work to support greater competition across Canada's banking sector November 19, 2026",
+    "link": "https://www.osfi-bsif.gc.ca/index%2ephp/en/news/osfi-launches-its-competitive-prudential-initiative-putting-resilience-work-support-greater",
+    "source_url": "https://www.osfi-bsif.gc.ca/en",
+    "relevancy": "Pending",
+    "alert_status": "new",
+    "tracked_by": "collector"
+  },
+  {
     "id": "a577d0b0d979ee8b",
     "discovered_at": "2026-11-28T14:41:10.761303+00:00",
     "country": "Canada - Federal",
