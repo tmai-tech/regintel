@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T00:37:58.013368+00:00",
+  "generated_at": "2026-12-03T05:49:22.611887+00:00",
   "counts": {
     "primary_sources": 1330,
     "tracking_records": 114,
@@ -9,12 +9,12 @@
     "updates": 845,
     "laws": 2245
   },
-  "last_collector_run": "2026-12-02T00:37:58.368545+00:00",
+  "last_collector_run": "2026-12-03T05:49:23.254861+00:00",
   "last_collector_stats": {
     "sources_attempted": 50,
     "ok": 44,
     "fail": 6,
-    "new_updates": 10,
+    "new_updates": 0,
     "total_updates": 845
   }
 }
