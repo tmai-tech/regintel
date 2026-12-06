@@ -1,5 +1,35 @@
 [
   {
+    "id": "28fbb5d04cbe1f85",
+    "discovered_at": "2026-12-06T14:49:21.355577+00:00",
+    "country": "Canada - Federal",
+    "region": "North America",
+    "authority": "Office of the Superintendent of Financial Institutions (OSFI)",
+    "law_area": "Private; Capital",
+    "topical_relevance": "Crypto/ Digital Assets, ESG, Derivatives, Public & OTC Market",
+    "title": "OSFI Superintendent Peter Routledge to speak and hold media scrum at the C.D. Howe Institute in Toronto December 4, 2026",
+    "link": "https://www.osfi-bsif.gc.ca/en/news/osfi-superintendent-peter-routledge-speak-hold-media-scrum-cd-howe-institute-toronto",
+    "source_url": "https://www.osfi-bsif.gc.ca/en",
+    "relevancy": "Pending",
+    "alert_status": "new",
+    "tracked_by": "collector"
+  },
+  {
+    "id": "3372b96fe4cafe48",
+    "discovered_at": "2026-12-06T14:49:21.355577+00:00",
+    "country": "Canada - Federal",
+    "region": "North America",
+    "authority": "Employment and Social Development Canada",
+    "law_area": "Enterprise",
+    "topical_relevance": "Environment Health & Safety, Labour and Employment, Modern Slavery, Records Management",
+    "title": "Joint statement on International Volunteer Day",
+    "link": "https://www.canada.ca/en/employment-social-development/news/2026/12/joint-statement-on-international-volunteer-day.html",
+    "source_url": "https://www.canada.ca/en/news/advanced-news-search/news-results.html?_=1594308968371&dprtmnt=departmentofemploymentandsocialdevelopment&start=&end=",
+    "relevancy": "Pending",
+    "alert_status": "new",
+    "tracked_by": "collector"
+  },
+  {
     "id": "125ee3c595125e18",
     "discovered_at": "2026-12-05T14:50:43.082746+00:00",
     "country": "Canada - Federal",
