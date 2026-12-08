@@ -1,5 +1,35 @@
 [
   {
+    "id": "fe9f7c256f39789f",
+    "discovered_at": "2026-12-08T17:22:24.229370+00:00",
+    "country": "Canada - Federal",
+    "region": "North America",
+    "authority": "Office of the Superintendent of Financial Institutions (OSFI)",
+    "law_area": "Private; Capital",
+    "topical_relevance": "Crypto/ Digital Assets, ESG, Derivatives, Public & OTC Market",
+    "title": "Risk Appetite Statement news release",
+    "link": "https://www.osfi-bsif.gc.ca/en/news/osfi-publishes-risk-appetite-statement-supporting-calculated-risk-taking-financial-resilience",
+    "source_url": "https://www.osfi-bsif.gc.ca/en",
+    "relevancy": "Pending",
+    "alert_status": "new",
+    "tracked_by": "collector"
+  },
+  {
+    "id": "fab2a6fa3579b12c",
+    "discovered_at": "2026-12-08T17:22:24.229370+00:00",
+    "country": "Canada - Federal",
+    "region": "North America",
+    "authority": "Office of the Privacy Commissioner of Canada",
+    "law_area": "Enterprise",
+    "topical_relevance": "Labour and Employment, Data Privacy, AI & Cybersecurity, Records Management",
+    "title": "Privacy Commissioner of Canada to appear before Standing Committee on Canadian Heritage on Bill C-34",
+    "link": "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/ma_2601208/",
+    "source_url": "https://www.priv.gc.ca/en/about-the-opc/publications/?Page=1",
+    "relevancy": "Pending",
+    "alert_status": "new",
+    "tracked_by": "collector"
+  },
+  {
     "id": "28fbb5d04cbe1f85",
     "discovered_at": "2026-12-06T14:49:21.355577+00:00",
     "country": "Canada - Federal",
