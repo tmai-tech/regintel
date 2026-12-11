@@ -1,5 +1,20 @@
 [
   {
+    "id": "ecd621c418c0681c",
+    "discovered_at": "2026-12-11T22:35:58.903778+00:00",
+    "country": "Canada - Federal",
+    "region": "North America",
+    "authority": "Bank of Canada",
+    "law_area": "Capital",
+    "topical_relevance": "Derivatives, Public & OTC Market",
+    "title": "The Bank of Canada has chosen FAPI 2.0 as the security profile for the consumer-driven banking framework",
+    "link": "https://www.bankofcanada.ca/2026/12/the-bank-of-canada-has-chosen-fapi-2-0-as-the-security-profile-for-the-consumer-driven-banking-framework/",
+    "source_url": "https://www.bankofcanada.ca/",
+    "relevancy": "Pending",
+    "alert_status": "new",
+    "tracked_by": "collector"
+  },
+  {
     "id": "275c0db95a6593f5",
     "discovered_at": "2026-12-10T21:33:41.865473+00:00",
     "country": "Canada - Federal",
