@@ -15714,6 +15714,24 @@
     "alert_status": "new"
   },
   {
+    "id": "8a5a601b26902989",
+    "name": "Firearms classification regime review and public consultation",
+    "summary": "Topics: National Security/ Defense/ Crit. Infra. · Law area: Private · Jurisdiction: Canada (federal) · Issued / tracked under: Public Safety Canada · Awaiting analyst review",
+    "country": "Canada",
+    "level": "Federal",
+    "level_detail": "Federal",
+    "law_area": "Private",
+    "topic": "National Security/ Defense/ Crit. Infra.",
+    "link": "https://www.canada.ca/en/public-safety-canada/consultations/firearms-classification-regime-review-public-consultation.html",
+    "authority": "Public Safety Canada",
+    "authority_url": "https://www.publicsafety.gc.ca/index-en.aspx",
+    "region": "North America",
+    "date": "2026-12-12T21:11:54.413975+00:00",
+    "source": "collector",
+    "relevancy": "Pending",
+    "alert_status": "new"
+  },
+  {
     "id": "9b4ce1db87e663f3",
     "name": "ESMA proposes key reforms to settlement discipline, supporting the transition to T+1",
     "summary": "Topics: Derivatives · Law area: Capital · Jurisdiction: EU (federal) · Issued / tracked under: European Securities and Markets Authority (ESMA)",
