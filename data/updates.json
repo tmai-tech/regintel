@@ -1,5 +1,20 @@
 [
   {
+    "id": "cdc286687fa3fc60",
+    "discovered_at": "2026-12-27T12:17:16.124994+00:00",
+    "country": "Canada - Federal",
+    "region": "North America",
+    "authority": "Bank of Canada",
+    "law_area": "Capital",
+    "topical_relevance": "Derivatives, Public & OTC Market",
+    "title": "Release: Business Outlook Survey and Canadian Survey of Consumer Expectations",
+    "link": "https://www.bankofcanada.ca/2027/01/release-business-outlook-survey-and-canadian-survey-of-consumer-expectations-january-18-2027/",
+    "source_url": "https://www.bankofcanada.ca/",
+    "relevancy": "Pending",
+    "alert_status": "new",
+    "tracked_by": "collector"
+  },
+  {
     "id": "4e10bdf39a791814",
     "discovered_at": "2026-12-24T12:55:02.208527+00:00",
     "country": "Canada - Federal",

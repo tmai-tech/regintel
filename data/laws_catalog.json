@@ -16326,6 +16326,24 @@
     "alert_status": "new"
   },
   {
+    "id": "cdc286687fa3fc60",
+    "name": "Release: Business Outlook Survey and Canadian Survey of Consumer Expectations",
+    "summary": "Topics: Derivatives, Public & OTC Market · Law area: Capital · Jurisdiction: Canada (federal) · Issued / tracked under: Bank of Canada · Awaiting analyst review",
+    "country": "Canada",
+    "level": "Federal",
+    "level_detail": "Federal",
+    "law_area": "Capital",
+    "topic": "Derivatives, Public & OTC Market",
+    "link": "https://www.bankofcanada.ca/2027/01/release-business-outlook-survey-and-canadian-survey-of-consumer-expectations-january-18-2027/",
+    "authority": "Bank of Canada",
+    "authority_url": "https://www.bankofcanada.ca/",
+    "region": "North America",
+    "date": "2026-12-27T12:17:16.124994+00:00",
+    "source": "collector",
+    "relevancy": "Pending",
+    "alert_status": "new"
+  },
+  {
     "id": "9b4ce1db87e663f3",
     "name": "ESMA proposes key reforms to settlement discipline, supporting the transition to T+1",
     "summary": "Topics: Derivatives · Law area: Capital · Jurisdiction: EU (federal) · Issued / tracked under: European Securities and Markets Authority (ESMA)",
