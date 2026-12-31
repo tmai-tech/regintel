@@ -1,5 +1,20 @@
 [
   {
+    "id": "a0ecdc6805ce83ed",
+    "discovered_at": "2026-12-31T13:37:22.320670+00:00",
+    "country": "Canada - Federal",
+    "region": "North America",
+    "authority": "Government of Canada",
+    "law_area": "Enterprise",
+    "topical_relevance": "All",
+    "title": "Consultation: proposed update to the incorporated by reference list for the Ministerial Reliance Order to address antimicrobial resistance",
+    "link": "https://www.canada.ca/en/health-canada/programs/consultation-proposed-update-incorporated-reference-list-ministerial-reliance-order-antimicrobial-resistance.html",
+    "source_url": "https://www.canada.ca/en/government/system/consultations/consultingcanadians.html",
+    "relevancy": "Pending",
+    "alert_status": "new",
+    "tracked_by": "collector"
+  },
+  {
     "id": "cdc286687fa3fc60",
     "discovered_at": "2026-12-27T12:17:16.124994+00:00",
     "country": "Canada - Federal",

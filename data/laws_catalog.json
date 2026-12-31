@@ -16344,6 +16344,24 @@
     "alert_status": "new"
   },
   {
+    "id": "a0ecdc6805ce83ed",
+    "name": "Consultation: proposed update to the incorporated by reference list for the Ministerial Reliance Order to address antimicrobial resistance",
+    "summary": "Topics: All · Law area: Enterprise · Jurisdiction: Canada (federal) · Issued / tracked under: Government of Canada · Awaiting analyst review",
+    "country": "Canada",
+    "level": "Federal",
+    "level_detail": "Federal",
+    "law_area": "Enterprise",
+    "topic": "All",
+    "link": "https://www.canada.ca/en/health-canada/programs/consultation-proposed-update-incorporated-reference-list-ministerial-reliance-order-antimicrobial-resistance.html",
+    "authority": "Government of Canada",
+    "authority_url": "https://www.canada.ca/en/government/system/consultations/consultingcanadians.html",
+    "region": "North America",
+    "date": "2026-12-31T13:37:22.320670+00:00",
+    "source": "collector",
+    "relevancy": "Pending",
+    "alert_status": "new"
+  },
+  {
     "id": "9b4ce1db87e663f3",
     "name": "ESMA proposes key reforms to settlement discipline, supporting the transition to T+1",
     "summary": "Topics: Derivatives · Law area: Capital · Jurisdiction: EU (federal) · Issued / tracked under: European Securities and Markets Authority (ESMA)",
